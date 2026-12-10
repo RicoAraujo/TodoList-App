@@ -1,0 +1,22 @@
+:root{
+    --blue-500: hsl(220, 98%, 61%);
+    --check-background: linear-gradient(hsl(192, 100%, 67%), hsl(280, 87%, 65%));
+
+    /* Light Theme */
+    --gray-50: hsl(0, 0%, 98%);
+    --purple-300: hsl(234, 39%, 85%);
+    --gray-300: hsl(233, 11%, 84%);
+    --gray-600: hsl(236, 9%, 61%);
+    --navy-850: hsl(235, 19%, 35%);
+
+    /* Dark Theme */
+    --navy-950: hsl(235, 21%, 11%);
+    --navy-900: hsl(235, 24%, 19%);
+    --purple-100: hsl(236, 33%, 92%);
+    --purple-600: hsl(235, 16%, 43%);
+    --purple-700: hsl(233, 14%, 35%);
+    --purple-800: hsl(237, 14%, 26%);
+    --gray-600: hsl(236, 9%, 61%);
+}
+
+
